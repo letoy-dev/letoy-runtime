@@ -1,0 +1,16 @@
+letoy-runtime
+Copyright 2026 letoy-dev
+
+https://github.com/letoy-dev/letoy-runtime
+
+The Apache License 2.0 applies to this repository's own materials.
+The runtime archive includes Ubuntu 24.04 arm64 packages, Node.js, OpenSSH,
+Git, ADB and related tools under their respective licenses. See the archive's
+/usr/share/doc/*/copyright and /opt/node/LICENSE, and the accompanying
+letoy-runtime.packages.txt for installed package versions.
+
+Build scripts and third-party notices:
+https://github.com/letoy-dev/letoy/tree/master/runtime
+https://github.com/letoy-dev/letoy/blob/master/docs/licenses/THIRD-PARTY-NOTICES.md
+
+Optional AI CLIs are installed separately by the user.
